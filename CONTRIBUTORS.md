@@ -299,6 +299,7 @@
 - [@pppobear](https://github.com/pppobear)
 - [@psyrendust](https://github.com/psyrendust)
 - [@qiyi71w](https://github.com/qiyi71w)
+- [@quantmind-br](https://github.com/quantmind-br)
 - [@radhakrsna168](https://github.com/radhakrsna168)
 - [@radkawar](https://github.com/radkawar)
 - [@rath](https://github.com/rath)
